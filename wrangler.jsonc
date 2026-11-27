@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "fi-kollen-push",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-27",
+  "kv_namespaces": [
+    {
+      "binding": "KV",
+      "id": "83bb09319c434e1ea1fcd6d010cfc9b4"
+    }
+  ]
+}
