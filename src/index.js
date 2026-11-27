@@ -39,7 +39,7 @@ function isLastWeekdayInStockholm() {
 
   const get = (type) => Number(parts.find((p) => p.type === type).value);
   const year = get("year");
-  const month = get("month");
+  const month = Number(get("month"));
   const day = get("day");
 
   const next = new Date(Date.UTC(year, month - 1, day));
